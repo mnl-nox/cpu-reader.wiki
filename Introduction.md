@@ -1,7 +1,6 @@
 
 # CPU Reader
 
-## Introdução
 
 O **CPU Reader** é um projeto desenvolvido para Linux com o objetivo de explorar, de forma prática, como obter e interpretar informações sobre o processador diretamente a partir do sistema operacional.
 
@@ -51,16 +50,6 @@ O objetivo principal é construir uma compreensão progressiva da relação entr
 O projeto parte de informações relativamente simples e pretende evoluir gradualmente para conceitos mais próximos do funcionamento interno da máquina.
 
 A intenção não é simplesmente reproduzir um monitor de sistema existente, mas compreender os mecanismos envolvidos na obtenção dessas informações e desenvolver uma implementação própria.
-
-## Filosofia do projeto
-
-O CPU Reader segue uma abordagem baseada em investigação:
-
-**observar → questionar → pesquisar → implementar → testar → medir → compreender.**
-
-Cada funcionalidade adicionada ao projeto representa uma oportunidade para estudar um conceito técnico relacionado.
-
-Por isso, o código é apenas uma parte do projeto. A documentação, os experimentos, os testes e as decisões de implementação também fazem parte do processo de aprendizado.
 
 ## Próximos passos
 
